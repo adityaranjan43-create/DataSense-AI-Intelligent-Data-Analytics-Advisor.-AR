@@ -1,0 +1,6 @@
+{
+  "name": "DataSense AI – Intelligent Data Analytics Advisor",
+  "description": "Turn Your Data Into Intelligent Decisions. Upload CSV or Excel datasets for automated profiling, quality diagnostics, and Gemini-powered ML algorithm and statistical recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
